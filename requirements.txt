@@ -1,0 +1,23 @@
+# Core (SPECTRUM, PRISM, evaluation)
+torch>=2.1
+torchvision>=0.16
+transformers>=4.57      # Qwen3-VL / GLM-4.1V need a recent release; TATR works with older ones
+accelerate
+pillow
+opencv-python
+numpy
+pandas
+tqdm
+pycocotools
+
+# HTML handling + TEDS
+beautifulsoup4
+lxml
+apted
+distance
+
+# Table reconstruction
+pytesseract
+
+# Optional, CTR only
+# flash-attn            # faster Phi-4-multimodal on Ampere+ GPUs
