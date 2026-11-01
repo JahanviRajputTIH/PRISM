@@ -3,14 +3,14 @@
 **Jahanvi Rajput, Dhruv Kudale, Nitin Singh Patel, Saikiran Kasturi, Ganesh Ramakrishnan**
 Indian Institute of Technology Bombay · BharatGen
 
-[**Paper**](TODO-add-paper-link) | [**SPECTRUM weights**](TODO-add-weights-link) | [**CUSTARD**](https://universe.roboflow.com/delta-j3fai/custard-fmfwx) | [**TRIFLE**](TODO-add-trifle-link)
+[**Paper**](TODO-add-paper-link) | [**CUSTARD**](https://universe.roboflow.com/delta-j3fai/custard-fmfwx) | [**TRIFLE**](TODO-add-trifle-link)
 
 ---
 
 Existing Table Structure Recognition (TSR) models are largely English-centric and lean on script-specific textual cues, so they degrade on non-Latin tables. **PRISM** is a decoupled, script-agnostic TSR pipeline:
 
-1. **SPECTRUM** (Physical TSR) detects row and column bounding boxes. It is a Table Transformer (TATR) fine-tuned on *text-masked* English tables, which forces it to rely on geometry (ruling lines, alignment, spacing) rather than glyphs.
-2. **SPRINT** (Logical TSR) predicts the table's logical structure as an OTSL sequence.
+1. **SPECTRUM** (Physical TSR) detects row and column bounding boxes. It is a Table Transformer (TATR) fine-tuned on *text-masked* English tables, which forces it to rely on geometry (ruling lines, alignment, spacing) rather than glyphs. Find the model in the Releases section.
+2. **SPRINT** (Logical TSR) predicts the table's logical structure as an OTSL sequence. Find the model in the Releases section.
 3. **Grid-based alignment** reconciles the two into bounding-box-attributed HTML, which feeds OCR-based **Table Reconstruction (TR)** and LLM-based **Complex Table Reasoning (CTR)**.
 
 We also release two benchmarks: **CUSTARD** (1,215 tables, 12 non-Latin languages, row/column + logical annotations) and **TRIFLE** (364 tables and 714 reasoning QA pairs in Hindi, Telugu and Punjabi).
@@ -28,11 +28,8 @@ PRISM/
 │   └── teds/               # TEDS / TEDS-S metric and evaluation script (Tables 7, 9)
 ├── ctr/                    # Complex Table Reasoning with end-to-end VLMs on TRIFLE (Table 10)
 │   └── single_image/       # Standalone single-image inference script per VLM
-├── tools/custard/          # TATR-based pre-annotation used while building CUSTARD
 ├── data/                   # CUSTARD + TRIFLE ground truth (images downloaded separately)
 ├── predictions/            # Released model outputs used to produce the paper's tables
-├── checkpoints/            # Place SPECTRUM weights and VLM checkpoints here
-└── outputs/                # Created at runtime (git-ignored)
 ```
 
 Every folder has its own README. All scripts resolve paths relative to the repository root, so they can be run from any working directory.
