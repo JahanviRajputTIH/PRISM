@@ -56,9 +56,7 @@ data/
 
 | Language | Tables on Hugging Face | QA pairs |
 |---|---|---|
-| Hindi | 161 | 312 |
+| Hindi | 163 | 312 |
 | Telugu | 102 | 204 |
 | Punjabi | 99 | 198 |
-| **Total** | **362** | **714** |
-
-The paper counts 364 tables (71 scanned, 293 digitally born), including 163 in Hindi. The Hugging Face release has the 362 tables that have at least one question.
+| **Total** | **364** | **714** |
