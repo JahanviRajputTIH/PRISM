@@ -3,7 +3,7 @@
 **Jahanvi Rajput, Dhruv Kudale, Nitin Singh Patel, Saikiran Kasturi, Ganesh Ramakrishnan**
 Indian Institute of Technology Bombay · BharatGen
 
-[**Paper**](TODO-add-paper-link) | [**CUSTARD**](https://universe.roboflow.com/delta-j3fai/custard-fmfwx) | [**TRIFLE**](TODO-add-trifle-link)
+[**Paper**](https://arxiv.org/abs/2611.39900v1) | [**CUSTARD**](https://huggingface.co/datasets/jahanvirajput/CUSTARD) | [**TRIFLE**](TODO-add-trifle-link)
 
 ---
 
